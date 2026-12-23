@@ -106,6 +106,10 @@ h1 {
     padding: 8px 0px 8px;
 }
 
+.redtext {
+    color: red;
+}
+
 a {
     line-height: 1.5;
 }
