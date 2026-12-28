@@ -1,7 +1,12 @@
 @charset "UTF-8";
 
+textarea {
+  max-width: 100%;
+}
+
 html, body {
-    background-color: white;
+    background-image: url(background1.JPG);
+    background-size: cover;
     margin: 0; 
     padding: 0;
     line-height: 1;
@@ -18,25 +23,40 @@ html, body {
 #headerinside {
     width: 720px;
     max-width: 100%;
-    height: 85%;
+    height: 70%;
     margin: 0 auto;
 }
 
+#fc2counter {
+    width: 720px;
+    max-width: 100%;
+    height: 15%;
+    margin: 0 auto;
+}
+
+/*ここのボタンの高さは開発環境でも絶対いじるな、カウンター出たときに死ぬ*/
 #headerbuttons {
     width: 720px;
     max-width: 100%;
-    height: 20%;
+    height: 15%;
     margin: 0 auto;
 }
 
 #main {
+  background-color: rgb(236, 250, 255);
     width: 720px;
+    min-height: 100dvh;
     max-width: 100%;
     margin: 0 auto;
+    padding: 10px 10px 0px;
 }
 
 .btn {
-    border: 0;
+  display: inline-flex;
+  border: 0;
+  height: 80%;
+  align-items: center;
+  vertical-align: middle;
   padding: 0 20px;
   font-size: 1rem;
   text-align: center;
@@ -69,7 +89,7 @@ html, body {
     width: 100%;
     max-width: 100%;
     border: 0;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     text-align: center;
     font-style: italic;
     color: white;
@@ -106,10 +126,6 @@ h1 {
     padding: 8px 0px 8px;
 }
 
-.redtext {
-    color: red;
-}
-
 a {
     line-height: 1.5;
 }
@@ -140,4 +156,20 @@ a {
 
 #rframe2 {
     width: 40%;
+}
+
+.usuimoji {
+  color: gray;
+}
+
+#commentmain {
+  background-color: rgb(201, 201, 201);
+  width: 100%; 
+  height: 800px;
+}
+
+#commentinput {
+  background-color: white;
+  width: 99%;
+  margin: 0 auto;
 }
